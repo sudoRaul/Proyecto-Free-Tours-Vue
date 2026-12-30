@@ -2,7 +2,7 @@
     <footer class="footer">
       <p class="fs-5">Sigue Nuestras Redes Sociales</p>
       <span>
-        <span class="me-5 fs-5"><img src="@/images/iconos/email.svg" alt="Email Logo"> dreamTrip@gmail.com</span>
+        <span class="me-5 fs-5"><img src="@/images/iconos/email.svg" alt="Email Logo"> info@freetours.example</span>
         <span class="fs-5"><img src="@/images/iconos/telefono.svg" alt="Telefono Logo">+376 845 051 921</span>
       </span>
       <br>
@@ -13,7 +13,7 @@
         <img src="@/images/iconos/linkedin.png" alt="Logo LinkedIn" width="28px" height="28px" class="ms-1">
         <img src="@/images/iconos/yt.png" alt="Logo YouTube" width="28px" height="28px" class="ms-3">
       </div>
-      <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><span property="dct:title">DreamTrip</span>
+      <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><span property="dct:title">FreeTours</span>
       by <span property="cc:attributionName">Raul Rodriguez</span> is licensed under <br>
       <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" 
       style="display:inline-block;">CC BY-NC-ND 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" 
