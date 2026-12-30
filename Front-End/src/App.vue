@@ -29,7 +29,7 @@ function manejarSesionCerrada() {
 
 <template>
   <Header
-    title="DreamTrip"
+    title="FreeTours"
     :usuarioAutenticado="usuarioAutenticado"
     @sesionIniciada="manejarSesionIniciada"
     @sesionCerrada="manejarSesionCerrada"
