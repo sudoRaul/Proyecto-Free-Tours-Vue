@@ -1,12 +1,12 @@
-# 🌍 DreamTrip - Plataforma de Rutas Turísticas
+# 🌍 FreeTours - Plataforma de Rutas Turísticas
 
-¡Bienvenido a **DreamTrip**! Esta es una aplicación web desarrollada como proyecto del Segundo Trimestre del grado Superior de Desarrollo de Aplicaciones Web en los módulos de Desarrollo Web en entorno cliente y Diseño de interfaces Web, centrada en la gestión de rutas turísticas y la experiencia del usuario a través de valoraciones y reservas. 🚀
+¡Bienvenido a **FreeTours**! Esta es una aplicación web desarrollada como proyecto del Segundo Trimestre del grado Superior de Desarrollo de Aplicaciones Web en los módulos de Desarrollo Web en entorno cliente y Diseño de interfaces Web, centrada en la gestión de rutas turísticas y la experiencia del usuario a través de valoraciones y reservas. 🚀
 
 ---
 
 ## 📌 Descripción del Proyecto
 
-**DreamTrip** permite a los usuarios registrarse, reservar rutas turísticas, visualizar sus reservas (futuras y pasadas) y valorar las rutas una vez completadas. Está diseñada pensando en la experiencia del cliente, la accesibilidad y la facilidad de uso para los administradores, guías turísticos y clientes.
+**FreeTours** permite a los usuarios registrarse, reservar rutas turísticas, visualizar sus reservas (futuras y pasadas) y valorar las rutas una vez completadas. Está diseñada pensando en la experiencia del cliente, la accesibilidad y la facilidad de uso para los administradores, guías turísticos y clientes.
 
 ---
 
@@ -96,7 +96,7 @@ framework.
 
 ## 📩 Contacto
 
-Puedes contactarme por correo y estaré encantado de conocernos:  
+Puedes contactarme por correo y estaré encantado de conocerte:  
 📧 **rrodfer05@gmail.com**
 
 
